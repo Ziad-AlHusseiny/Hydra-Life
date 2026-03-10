@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💧</text></svg>">
+    <title>HydraLife | Hydrate better. Feel clearer.</title>
+    <meta name="description"
+        content="HydraLife helps you understand hydration, recognize signs of dehydration, and build better daily water habits.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- 1. Sticky Navbar -->
+    <nav id="navbar" class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">HydraLife</a>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#signs">Signs</a></li>
+                <li><a href="#timing">Timing</a></li>
+                <li><a href="#calculator">Calculator</a></li>
+                <li><a href="#myths">Myths</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">
+                    <div class="icon-wrapper">
+                        <!-- Sun / Droplet -->
+                        <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                        </svg>
+                        <!-- Moon / Deep Sea -->
+                        <svg class="moon-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </div>
+                </button>
+                <a href="#calculator" class="btn btn-primary nav-cta">Check Your Hydration</a>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 2. Hero Section -->
+    <section id="hero" class="hero section">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="eyebrow">Daily hydration for modern life</span>
+                <h1 class="hero-title">Better <span class="animated-hydration">hydration</span> supports clearer
+                    thinking, steadier energy, and healthier daily
+                    habits.</h1>
+                <p class="hero-subtitle">
+                    Water does more than satisfy thirst. Good hydration helps your body stay balanced, supports comfort
+                    through busy days, and makes it easier to think, move, and function with less friction. Based on
+                    trusted health guidance, this page turns hydration into simple daily action.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#calculator" class="btn btn-primary">Check Your Hydration</a>
+                    <a href="#benefits" class="btn btn-secondary">Explore the Guide</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat"><span class="stat-icon">💧</span> Daily guidance</div>
+                    <div class="stat"><span class="stat-icon">👀</span> Warning signs</div>
+                    <div class="stat"><span class="stat-icon">⏱️</span> Smarter timing</div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <!-- Abstract Premium Visual -->
+                <div class="glass-blob blob-1"></div>
+                <div class="glass-blob blob-2"></div>
+                <div class="glass-card main-glass">
+                    <div class="glass-icon">💧</div>
+                    <h3>Stay Balanced</h3>
+                    <p>Unlock steady energy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Why Water Matters -->
+    <section id="benefits" class="benefits section bg-soft">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Water Matters</h2>
+                <p class="section-intro">Hydration is not only about thirst. It supports daily body function, helps you
+                    stay comfortable, and makes it easier to think and move through the day with less friction.</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="card premium-card">
+                    <div class="card-icon">🧠</div>
+                    <h3>Clearer Thinking</h3>
+                    <p>Even mild dehydration can be linked with unclear thinking and reduced mental sharpness.</p>
+                </div>
+                <div class="card premium-card">
+                    <div class="card-icon">⚡</div>
+                    <h3>Steadier Energy</h3>
+                    <p>Feeling tired, drained, or lightheaded can be part of dehydration. Good hydration supports daily
+                        body function.</p>
+                </div>
+                <div class="card premium-card">
+                    <div class="card-icon">⚖️</div>
+                    <h3>Body Balance</h3>
+                    <p>Water helps the body manage temperature and maintain normal function, especially on active days
+                        and in warm environments.</p>
+                </div>
+                <div class="card premium-card">
+                    <div class="card-icon">🥤</div>
+                    <h3>A Better Default Drink</h3>
+                    <p>Plain water has no calories, and choosing it instead of sugary drinks can help reduce extra
+                        calorie intake.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Signs of Dehydration -->
+    <section id="signs" class="signs section">
+        <div class="container">
+            <div class="section-header">
+                <h2>How to notice dehydration before it grows louder</h2>
+            </div>
+            <div class="signs-grid">
+                <div class="symptom-card">
+                    <div class="symptom-icon">👅</div>
+                    <div class="symptom-text">
+                        <h4>Thirst</h4>
+                        <p>Often the first gentle push from your body that fluids are low.</p>
+                    </div>
+                </div>
+                <div class="symptom-card">
+                    <div class="symptom-icon">🌵</div>
+                    <div class="symptom-text">
+                        <h4>Dry mouth</h4>
+                        <p>Less saliva production can make your mouth and throat feel unusually dry.</p>
+                    </div>
+                </div>
+                <div class="symptom-card">
+                    <div class="symptom-icon">🟡</div>
+                    <div class="symptom-text">
+                        <h4>Dark yellow urine</h4>
+                        <p>Urine color can be a useful everyday clue. Pale yellow is often a better sign than dark,
+                            concentrated urine.</p>
+                    </div>
+                </div>
+                <div class="symptom-card">
+                    <div class="symptom-icon">🚽</div>
+                    <div class="symptom-text">
+                        <h4>Peeing less often</h4>
+                        <p>Fewer trips to the bathroom can indicate your body is holding onto fluids.</p>
+                    </div>
+                </div>
+                <div class="symptom-card">
+                    <div class="symptom-icon">🥱</div>
+                    <div class="symptom-text">
+                        <h4>Feeling tired</h4>
+                        <p>Unexplained sluggishness or a drop in energy can trace back to poor hydration.</p>
+                    </div>
+                </div>
+                <div class="symptom-card">
+                    <div class="symptom-icon">💫</div>
+                    <div class="symptom-text">
+                        <h4>Feeling dizzy or lightheaded</h4>
+                        <p>When fluid balance drops, some people notice dizziness, lightheadedness, or a washed-out
+                            feeling.</p>
+                    </div>
+                </div>
+            </div>
+            <p class="disclaimer">Severe or persistent symptoms need proper medical care. This guide is educational, not
+                a diagnosis tool.</p>
+        </div>
+    </section>
+
+    <!-- 5. Hydrated vs Dehydrated Comparison -->
+    <section id="comparison" class="comparison section bg-soft">
+        <div class="container">
+            <div class="section-header">
+                <h2>A Day in Contrast</h2>
+                <p>A practical everyday difference, not a miracle claim.</p>
+            </div>
+            <div class="compare-wrapper">
+                <div class="compare-side hydrated-side">
+                    <h3>Hydrated</h3>
+                    <ul class="compare-list">
+                        <li><span class="icon">✨</span> Clearer mind</li>
+                        <li><span class="icon">✨</span> Steadier comfort</li>
+                        <li><span class="icon">✨</span> Lighter daily movement</li>
+                        <li><span class="icon">✨</span> Better urine color pattern</li>
+                        <li><span class="icon">✨</span> Easier to stay active</li>
+                    </ul>
+                </div>
+                <div class="compare-side dehydrated-side">
+                    <h3>Dehydrated</h3>
+                    <ul class="compare-list">
+                        <li><span class="icon">🌫️</span> Foggy thinking</li>
+                        <li><span class="icon">🌫️</span> More dryness and thirst</li>
+                        <li><span class="icon">🌫️</span> More fatigue</li>
+                        <li><span class="icon">🌫️</span> Darker urine</li>
+                        <li><span class="icon">🌫️</span> Activity feeling harder</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Smart Water Timing Timeline -->
+    <section id="timing" class="timing section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Smart Water Timing</h2>
+                <p>Consistency, not perfection.</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h4>After waking up</h4>
+                        <p>Start the day with water.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h4>With breakfast</h4>
+                        <p>Attach hydration to an existing habit.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h4>Mid-morning</h4>
+                        <p>Do not wait until you feel drained.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h4>With lunch</h4>
+                        <p>Use meals as hydration anchors.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h4>Mid-afternoon</h4>
+                        <p>Many people fade here.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h4>During/after exercise</h4>
+                        <p>Sweating changes fluid needs.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h4>Early evening</h4>
+                        <p>Top up without overloading right before bed.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Daily Hydration Estimate (Water Intake Calculator) -->
+    <section id="calculator" class="calculator section bg-soft">
+        <div class="container">
+            <div class="calculator-wrapper">
+                <div class="calc-content">
+                    <h2>Daily Hydration Estimate</h2>
+                    <p>Get a practical estimate of your daily fluid needs based on your body, activity, and climate.</p>
+
+                    <form id="waterCalcForm" class="calc-form">
+                        <div class="form-group">
+                            <label for="weight">Weight (in kg)</label>
+                            <input type="number" id="weight" min="30" max="250" placeholder="e.g. 70" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="activity">Activity Level</label>
+                            <select id="activity" required>
+                                <option value="low">Low (Sedentary)</option>
+                                <option value="med">Moderate (Light Exercise)</option>
+                                <option value="high">High (Active / Training)</option>
+                            </select>
+                        </div>
+                        <div class="form-group toggle-group">
+                            <label class="toggle-label" for="climate">
+                                <span>Hot Climate or Summer Day?</span>
+                                <div class="toggle-switch">
+                                    <input type="checkbox" id="climate">
+                                    <span class="slider round"></span>
+                                </div>
+                            </label>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Calculate Estimate</button>
+                    </form>
+                </div>
+
+                <div class="calc-result" id="calcResult" style="display: none;">
+                    <span class="calc-icon">💧</span>
+                    <h3>Suggested daily fluid range</h3>
+                    <div class="result-number"><span id="resultVal">2.3 - 2.9</span> L</div>
+                    <div class="result-notes">
+                        <p class="strong-note">Your needs may be higher with heat, exercise, or illness.</p>
+                        <p class="calc-disclaimer">Note: This is a practical estimate, not medical advice. General
+                            guidance exists, but body size, activity, heat, and health context all matter.</p>
+                    </div>
+                    <button id="recalcBtn" class="btn btn-secondary mt-2">Recalculate</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Lifestyle Tabs -->
+    <section id="lifestyle" class="lifestyle section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Hydration for Your Routine</h2>
+                <p>Personalized practical advice for your day.</p>
+            </div>
+
+            <div class="tabs-container">
+                <div class="tabs-nav">
+                    <button class="tab-btn active" data-tab="student">Student</button>
+                    <button class="tab-btn" data-tab="athlete">Athlete</button>
+                    <button class="tab-btn" data-tab="office">Office Worker</button>
+                </div>
+
+                <div class="tab-content active" id="tab-student">
+                    <div class="lifestyle-grid">
+                        <div class="tab-card pain-points">
+                            <h4>Challenges</h4>
+                            <ul>
+                                <li>Long study sessions</li>
+                                <li>Forgetting water</li>
+                                <li>Brain fog</li>
+                            </ul>
+                        </div>
+                        <div class="tab-card advice">
+                            <h4>Practical Advice</h4>
+                            <ul>
+                                <li>Keep a bottle visible on your desk</li>
+                                <li>Drink between study blocks</li>
+                                <li>Start early in the day</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="tab-athlete">
+                    <div class="lifestyle-grid">
+                        <div class="tab-card pain-points">
+                            <h4>Challenges</h4>
+                            <ul>
+                                <li>Sweat loss</li>
+                                <li>Underestimating fluid needs</li>
+                            </ul>
+                        </div>
+                        <div class="tab-card advice">
+                            <h4>Practical Advice</h4>
+                            <ul>
+                                <li>Begin exercise hydrated</li>
+                                <li>Sip during longer sessions</li>
+                                <li>Replace fluids after training</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="tab-office">
+                    <div class="lifestyle-grid">
+                        <div class="tab-card pain-points">
+                            <h4>Challenges</h4>
+                            <ul>
+                                <li>Coffee-only mornings</li>
+                                <li>Desk fatigue</li>
+                                <li>Long meetings</li>
+                            </ul>
+                        </div>
+                        <div class="tab-card advice">
+                            <h4>Practical Advice</h4>
+                            <ul>
+                                <li>Use routine anchors (like checking email)</li>
+                                <li>Drink before entering meetings</li>
+                                <li>Keep water at eye level</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Myth vs Fact -->
+    <section id="myths" class="myths section bg-soft">
+        <div class="container">
+            <div class="section-header">
+                <h2>Myth vs Fact</h2>
+                <p>Clear guidance over common misconceptions.</p>
+            </div>
+            <div class="myths-list">
+                <div class="myth-card">
+                    <div class="myth-side">
+                        <span class="badge badge-myth">Myth</span>
+                        <p>"If I'm not thirsty, I don't need water."</p>
+                    </div>
+                    <div class="fact-side">
+                        <span class="badge badge-fact">Fact</span>
+                        <p>Thirst is useful, but waiting too long can make hydration harder to maintain, especially in
+                            busy or hot conditions.</p>
+                    </div>
+                </div>
+                <div class="myth-card">
+                    <div class="myth-side">
+                        <span class="badge badge-myth">Myth</span>
+                        <p>"Everyone must drink exactly 8 glasses."</p>
+                    </div>
+                    <div class="fact-side">
+                        <span class="badge badge-fact">Fact</span>
+                        <p>Fluid needs vary. General guidance exists, but body size, activity, heat, and health context
+                            all matter.</p>
+                    </div>
+                </div>
+                <div class="myth-card">
+                    <div class="myth-side">
+                        <span class="badge badge-myth">Myth</span>
+                        <p>"Coffee completely dehydrates the body."</p>
+                    </div>
+                    <div class="fact-side">
+                        <span class="badge badge-fact">Fact</span>
+                        <p>Water is the best default choice, but caffeinated drinks can still contribute to daily fluid
+                            intake for many people.</p>
+                    </div>
+                </div>
+                <div class="myth-card">
+                    <div class="myth-side">
+                        <span class="badge badge-myth">Myth</span>
+                        <p>"Sports drinks are always better than water."</p>
+                    </div>
+                    <div class="fact-side">
+                        <span class="badge badge-fact">Fact</span>
+                        <p>For many everyday situations, water is enough. Extra needs depend on sweat loss, duration,
+                            and exercise context.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. FAQ -->
+    <section id="faq" class="faq section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            <div class="accordion">
+                <div class="accordion-item">
+                    <button class="accordion-header" aria-expanded="false">
+                        <span class="accordion-title">How much water do I actually need?</span>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Fluid needs vary based on your body size, activity level, climate, and overall health. While
+                            general guidelines exist, it's best to listen to your body and adjust as needed.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header" aria-expanded="false">
+                        <span class="accordion-title">Does coffee count?</span>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Yes, caffeinated drinks still provide fluids and can contribute to your daily intake.
+                            However, plain water remains the best default choice for hydration without added calories or
+                            stimulants.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header" aria-expanded="false">
+                        <span class="accordion-title">What urine color is a useful everyday sign?</span>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>A pale, clear yellow (like straw or light lemonade) usually indicates good hydration. Darker
+                            yellow or amber suggests you may need to drink more fluids.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header" aria-expanded="false">
+                        <span class="accordion-title">Can I drink too much water?</span>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Yes, although rare for average healthy people. Over-hydrating to extreme amounts faster than
+                            the kidneys can process can disrupt sodium balance. Sip steadily rather than forcing gallons
+                            unnecessarily.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header" aria-expanded="false">
+                        <span class="accordion-title">Do active people need more?</span>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Yes. When you sweat, you lose fluids that must be replaced to maintain performance and
+                            balance. Increased physical activity requires an increase in fluid intake.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. Final CTA -->
+    <section id="cta" class="cta section">
+        <div class="container cta-container">
+            <h2>Small hydration habits can change how your day feels.</h2>
+            <p>Build a simple rhythm, keep water visible, and make hydration easier than forgetting.</p>
+            <a href="#calculator" class="btn btn-primary btn-large">Check Your Hydration</a>
+        </div>
+    </section>
+
+    <!-- 12. Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>HydraLife</h3>
+                    <p>Water shapes the way you feel. Drink with intention.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#benefits">Why Water Matters</a></li>
+                        <li><a href="#signs">Warning Signs</a></li>
+                        <li><a href="#timing">Timing Guide</a></li>
+                        <li><a href="#calculator">Calculator</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>About</h4>
+                    <p>Designed as a premium static educational wellness site.</p>
+                    <p class="designer">Developed by Ziad Al-Husseiny</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HydraLife. All rights reserved. For educational purposes only. <br>Designed by <a
+                        href="https://www.linkedin.com/in/ziad-al-husseiny-79581132b/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BS1%2BYncd%2BTQKkx1IxRyISog%3D%3D"
+                        target="_blank" rel="noopener noreferrer" class="footer__credit">Ziad Al-Husseiny</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
